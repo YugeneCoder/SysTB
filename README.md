@@ -1,3 +1,5 @@
+> 😢 **Work in progress:** The paper was rejected, and some concurrent work offers stronger results. I am still revising and improving this project.
+
 # SysTradeBench (SysTB)
 
 
